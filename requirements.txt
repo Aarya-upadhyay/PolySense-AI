@@ -1,0 +1,22 @@
+
+# PDF processing
+pypdf
+
+# Text processing
+langchain-text-splitters
+
+# Embeddings
+sentence-transformers
+
+# Vector database
+chromadb
+
+# Local LLM connection
+ollama
+
+# Environment configuration
+python-dotenv
+
+# Frontend
+streamlit
+

@@ -1,0 +1,22 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# ChromaDB local database
+chroma_db/
+
+# Uploaded policy documents (may contain private information)
+data/uploaded_policies/
+
+# Temporary files
+*.log
+.DS_Store
